@@ -7,6 +7,11 @@
   `go env`  
   `{GOPATH}/bin/rdf2rdf -in=in.ttl -out=out.nt`
 
+### OpenRDF
+ * org.openrdf.rio.RDFParser
+ * e.g. used in [AGDISTIS](https://github.com/dice-group/AGDISTIS/blob/elasticsearch_development/src/main/java/org/aksw/agdistis/indexWriter/TripleIndexCreator.java#L31)
+ * Not tested yet
+
 ### glogg
 
 * GUI textfile viewer
